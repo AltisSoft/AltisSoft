@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./logo.png" alt="Altis Soft" width="180">
-
-### Transformando ideias em soluções digitais de alto impacto.
+<img src="./banner.png" alt="Altis Soft" width="2000">
 
 <p>
   <a href="https://github.com/AltisSoft">
@@ -60,30 +58,22 @@ Nosso foco está em qualidade, arquitetura limpa e experiências digitais que re
 
 ---
 
-# Como trabalhamos
+# Nossos pilares
 
-```text
-💡 Descoberta
-      │
-      ▼
-📋 Planejamento
-      │
-      ▼
-🎨 Design
-      │
-      ▼
-💻 Desenvolvimento
-      │
-      ▼
-🧪 Testes
-      │
-      ▼
-🚀 Deploy
-      │
-      ▼
-🤝 Suporte
-```
+🧠 **Estratégia**
+> Cada projeto começa entendendo o problema antes da solução.
 
+⚙️ **Tecnologia**
+> Utilizamos ferramentas modernas para criar produtos escaláveis.
+
+🎨 **Experiência**
+> Interfaces intuitivas que colocam o usuário no centro.
+
+🚀 **Performance**
+> Sistemas rápidos, seguros e preparados para crescer.
+
+🤝 **Parceria**
+> Acompanhamos nossos clientes durante toda a evolução do projeto.
 ---
 
 # Diferenciais
@@ -135,24 +125,43 @@ Nosso foco está em qualidade, arquitetura limpa e experiências digitais que re
 
 ---
 
-# Contato
+---
 
-📧 softaltis8@gmail.com
+# 📞 Entre em contato
 
-🌐 https://altissoft.com.br
+<p align="center">
 
-💼 https://linkedin.com/AltisSoft
+Tem um projeto em mente ou precisa de uma solução sob medida?
 
-📸 https://www.instagram.com/AltisSoft
+Estamos prontos para transformar sua ideia em realidade.
+
+<a href="https://wa.me/5583981457924">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+</a>
+<a href="https://wa.me/5588999416744">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+</a>
+
+<a href="mailto:contato@altissoft.com.br">
+    <img src="https://img.shields.io/badge/E--mail-2563EB?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/company/altis-soft">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://www.instagram.com/altissoft">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+</p>
 
 ---
 
 <div align="center">
 
-### Altis | Soft
+## 🚀 Vamos construir algo incrível juntos.
 
-**Software que leva sua empresa mais alto.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=120&section=footer"/>
+**Altis | Soft** • Soluções Digitais Inteligentes
 
 </div>
